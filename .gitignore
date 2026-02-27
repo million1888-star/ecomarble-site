@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+_tmp*/
+
+# Optional: keep original HD assets out of git
+assets/*
+!assets/EcoMarble TM.jpg
+!assets/伊珂美石：革新天然石材 重塑建筑空间.jpg
+!assets/伊珂美石海报.jpg
